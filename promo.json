@@ -1,10 +1,10 @@
 {
   "apps": [
     {
-      "name": "Superhero Ninja MP",
-      "packageName": "com.appcoreacs.iphone5slockscreenpro",
-      "targetAsin": "B00KG4T83A",
-      "storeUrl": "https://www.amazon.com/HeroMan-Ninja-Rescue-Mission-game/dp/B00KG4T83A",
+      "name": "Tractor Farming MP",
+      "packageName": "com.sh.bus.drive.school",
+      "targetAsin": "B0DJ6MLS94",
+      "storeUrl": "https://www.amazon.com/Driving-Simulator-Coach-Passengers-School/dp/B0DJ6MLS94",
       "rewardedVideoURL": "https://files.catbox.moe/hwfzo0.mp4"
     },
     {
@@ -16,9 +16,9 @@
     },
     {
       "name": "Tractor Farming MP",
-      "packageName": "com.hs.farming.tractor.game",
-      "targetAsin": "B0DJKCNXBV",
-      "storeUrl": "https://www.amazon.com/Farming-Tractor-Driving-Harvest-Simulator/dp/B0DJKCNXBV",
+      "packageName": "com.sh.bus.drive.school",
+      "targetAsin": "B0DJ6MLS94",
+      "storeUrl": "https://www.amazon.com/Driving-Simulator-Coach-Passengers-School/dp/B0DJ6MLS94",
       "rewardedVideoURL": "https://files.catbox.moe/isyhb0.mp4"
     }
     {
