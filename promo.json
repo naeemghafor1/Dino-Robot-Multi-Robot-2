@@ -1,10 +1,17 @@
 {
   "apps": [
     {
-      "name": "bus Racing MP",
-      "packageName": "com.sh.bus.drive.school",
-      "targetAsin": "B0DJ6MLS94",
-      "storeUrl": "https://www.amazon.com/Driving-Simulator-Coach-Passengers-School/dp/B0DJ6MLS94",
+      "name": "Multi Robot 3",
+      "packageName": "com.robot.transform.multi.ek",
+      "targetAsin": "B0F41DN1CD",
+      "storeUrl": "https://www.amazon.com/Super-Multi-Robot-Transform-Battle-Shooting/dp/B0F41DN1CD",
+      "rewardedVideoURL": "https://files.catbox.moe/kadrhm.mp4"
+    },
+    {
+      "name": "Multi Robot 3",
+      "packageName": "com.robot.transform.multi.ek",
+      "targetAsin": "B0F41DN1CD",
+      "storeUrl": "https://www.amazon.com/Super-Multi-Robot-Transform-Battle-Shooting/dp/B0F41DN1CD",
       "rewardedVideoURL": "https://files.catbox.moe/hwfzo0.mp4"
     },
     {
@@ -12,6 +19,13 @@
       "packageName": "com.robot.transform.multi.ek",
       "targetAsin": "B0F41DN1CD",
       "storeUrl": "https://www.amazon.com/Super-Multi-Robot-Transform-Battle-Shooting/dp/B0F41DN1CD",
+      "rewardedVideoURL": "https://files.catbox.moe/0kfia5.mp4"
+    },
+    {
+      "name": "bus Racing MP",
+      "packageName": "com.sh.bus.drive.school",
+      "targetAsin": "B0DJ6MLS94",
+      "storeUrl": "https://www.amazon.com/Driving-Simulator-Coach-Passengers-School/dp/B0DJ6MLS94",
       "rewardedVideoURL": "https://files.catbox.moe/hwfzo0.mp4"
     },
     {
@@ -40,13 +54,6 @@
       "packageName": "com.appcoreacs.iphone5slockscreenpro",
       "targetAsin": "B00KG4T83A",
       "storeUrl": "https://www.amazon.com/HeroMan-Ninja-Rescue-Mission-game/dp/B00KG4T83A",
-      "rewardedVideoURL": "https://files.catbox.moe/hwfzo0.mp4"
-    },
-    {
-      "name": "Multi Robot 3",
-      "packageName": "com.robot.transform.multi.ek",
-      "targetAsin": "B0F41DN1CD",
-      "storeUrl": "https://www.amazon.com/Super-Multi-Robot-Transform-Battle-Shooting/dp/B0F41DN1CD",
       "rewardedVideoURL": "https://files.catbox.moe/hwfzo0.mp4"
     },
    {
